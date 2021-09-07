@@ -1,6 +1,6 @@
 ## Docker
-* [Installation](docker/Installation.md)
-* [Getting Started](docker/GettingStarted.md)
+* [Installation](https://github.com/rmarasigan/notes/wiki/Docker-Installation)
+* [Getting Started](https://github.com/rmarasigan/notes/wiki/Getting-Started)
 * [Dockerfile](docker/Docker-file.md)
 * [Dockerfile Reference](docker/DockerfileReference.md)
 * [Docker Volumes](docker/Volumes.md)
